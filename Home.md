@@ -1,10 +1,10 @@
 # Projeto "005"
 
-**Nome: Projeto Plataforma Matchmaking**
+**Nome:** Projeto Plataforma Matchmaking
 
-**Missão/Objetivo:**
+**Missão/Objetivo:** Estimular a geração bilateral de negócios do setor de tecnologia entre corporates da Irlanda e startups do Brasil e vice-versa. Este projeto tem como objetivo criar uma plataforma que permita às empresas dos dois países divulgar os seus perfis, ofertar produtos/serviços, encontrar possíveis parceiros com interesses comuns, agendar reuniões virtuais e iniciar tratativas dentro de um mesmo ambiente.
 
-**Integrantes: Agatha Thalita Torres Soares, Bryan Andrey Ferreira de Souza, Evelyn Laura Alves de Souza Costa e Layla Dias Siqueira Ferreira**
+**Integrantes:** Agatha Thalita Torres Soares, Bryan Andrey Ferreira de Souza, Evelyn Laura Alves de Souza Costa e Layla Dias Siqueira Ferreira
 
 **Orientador(a):** Prof. Edson Marchetti da Silva 
 
