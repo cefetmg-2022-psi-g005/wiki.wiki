@@ -1,4 +1,4 @@
-# Interfaces de usuário []
+# Interfaces de usuário
 
 |#| Código e Nome | Descrição | Atores | Código dos Requisitos Relacionados|
 |:-:|:-|:-|:-|:-|
