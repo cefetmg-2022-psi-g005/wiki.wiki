@@ -8,17 +8,17 @@ Esboço da interface [Página de Início]
 
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| ... |  |  |  |  |  |
+| 1 | Pesquisar | Usuário busca por Startup ou Corporate | Caracteres alfanuméricos | Texto | Campo com máximo de 40 caracteres|
 
 ### Comandos
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-| 1 |  |  |  | 
-| 2 |  |  |  |  
-| ... |  |  |  | 
+| 1 | Realizar Busca | Faz consulta a partir do nome informado pelo usuário | Não se aplica |  
+| 2 | Início | Item Menu que direciona para página inicial do site | Não se aplica | 
+| 3 | Agenda | Item Menu que direciona para página da agenda e solicitações de reunião do site | Se usuário não estiver logado, o item Agenda direcionará para página de login | 
+| 4 | Perfil | Ícone Menu que direciona para página do perfil pessoal da Startup ou Corporate | Se usuário não estiver logado, o item Perfil direcionará para página de login |
+| 5 | Login | Ícone Menu que direciona para página de login | Se usuário estiver logado, o ícone "Sair" aparecerá | 
 
 ##  Interface de usuário [Cadastro Startup]
 
@@ -91,8 +91,11 @@ Esboço da interface [Busca]
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
 | 1 | Realizar Busca | Faz consulta a partir do nome informado pelo usuário | Não se aplica | 
-| 2 |  |  |  |  
-| ... |  |  |  | 
+| 2 | Card Startup/Corporate | Permite acessar perfil da Startup ou Corporate a partir dos resultados da pesquisa | Não se aplica |  
+| 3 | Início | Item Menu que direciona para página inicial do site | Não se aplica | 
+| 4 | Agenda | Item Menu que direciona para página da agenda e solicitações de reunião do site | Se usuário não estiver logado, o item Agenda direcionará para página de login | 
+| 5 | Perfil | Ícone Menu que direciona para página do perfil pessoal da Startup ou Corporate | Se usuário não estiver logado, o item Perfil direcionará para página de login |
+| 6 | Login | Ícone Menu que direciona para página de login | Se usuário estiver logado, o ícone "Sair" aparecerá | 
 
 ##  Interface de usuário [Perfil da Startup]
 
@@ -104,17 +107,19 @@ Esboço da interface [Perfil da Startup]
 
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| ... |  |  |  |  |  |
+| 1 | Pesquisar | Usuário busca por Startup ou Corporate | Caracteres alfanuméricos | Texto | Campo com máximo de 40 caracteres|
 
 ### Comandos
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-| 1 |  |  |  | 
-| 2 |  |  |  |  
-| ... |  |  |  | 
+| 1 | Realizar Busca | Faz consulta a partir do nome informado pelo usuário | Não se aplica |  
+| 2 | Início | Item Menu que direciona para página inicial do site | Não se aplica | 
+| 3 | Agenda | Item Menu que direciona para página da agenda e solicitações de reunião do site | Se usuário não estiver logado, o item Agenda direcionará para página de login | 
+| 4 | Perfil | Ícone Menu que direciona para página do perfil pessoal da Startup ou Corporate | Se usuário não estiver logado, o item Perfil direcionará para página de login |
+| 5 | Login | Ícone Menu que direciona para página de login | Se usuário estiver logado, o ícone "Sair" aparecerá |   
+| 6 | Editar | Permite a edição de determinados dados do perfil da Startup | Comando aparece apenas para perfil pessoal da Startup que estiver logado e acessando o próprio perfil | 
+| 7 | Agendar Reunião | Permite realizar solicitação de reunião com a Startup | Comando aparece apenas para perfis de Startup diferentes do usuário logado |
 
 ##  Interface de usuário [Perfil da Corporate]
 
@@ -126,17 +131,19 @@ Esboço da interface [Perfil da Corporate]
 
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| ... |  |  |  |  |  |
+| 1 | Pesquisar | Usuário busca por Startup ou Corporate | Caracteres alfanuméricos | Texto | Campo com máximo de 40 caracteres|
 
 ### Comandos
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-| 1 |  |  |  | 
-| 2 |  |  |  |  
-| ... |  |  |  | 
+| 1 | Realizar Busca | Faz consulta a partir do nome informado pelo usuário | Não se aplica |  
+| 2 | Início | Item Menu que direciona para página inicial do site | Não se aplica | 
+| 3 | Agenda | Item Menu que direciona para página da agenda e solicitações de reunião do site | Se usuário não estiver logado, o item Agenda direcionará para página de login | 
+| 4 | Perfil | Ícone Menu que direciona para página do perfil pessoal da Startup ou Corporate | Se usuário não estiver logado, o item Perfil direcionará para página de login |
+| 5 | Login | Ícone Menu que direciona para página de login | Se usuário estiver logado, o ícone "Sair" aparecerá |   
+| 6 | Editar | Permite a edição de determinados dados do perfil da Corporate | Comando aparece apenas para perfil pessoal da Corporate que estiver logado e acessando o próprio perfil | 
+| 7 | Agendar Reunião | Permite realizar solicitação de reunião com a Corporate | Comando aparece apenas para perfis de Corporate diferentes do usuário logado |
 
 ##  Interface de usuário [Agenda da Startup]
 
@@ -148,9 +155,7 @@ Esboço da interface [Agenda da Startup]
 
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| ... |  |  |  |  |  |
+| 1 | Pesquisar | Usuário busca por Startup ou Corporate | Caracteres alfanuméricos | Texto | Campo com máximo de 40 caracteres|
 
 ### Comandos
 
