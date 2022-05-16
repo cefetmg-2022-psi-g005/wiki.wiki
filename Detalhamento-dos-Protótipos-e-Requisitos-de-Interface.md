@@ -1,6 +1,6 @@
 ##  Interface de usuário [Página de Início]
 
-### Leiaute sugerido
+
 
 Esboço da interface [Página de Início]
 
@@ -161,9 +161,9 @@ Esboço da interface [Agenda da Startup]
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-| 1 |  |  |  | 
-| 2 |  |  |  |  
-| ... |  |  |  | 
+| 1 | Aceitar | Aceita solicitação de reunião | Não se aplica | 
+| 2 | Recusar | Recusa solicitação de reunião | Não se aplica |  
+| 3 | Realizar Busca | Faz consulta a partir do nome informado pelo usuário | Não se aplica | 
 
 ##  Interface de usuário [Agenda da Corporate]
 
@@ -175,14 +175,12 @@ Esboço da interface [Agenda da Corporate]
 
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| ... |  |  |  |  |  |
+| 1 | Pesquisar | Usuário busca por Startup ou Corporate | Caracteres alfanuméricos | Texto | Campo com máximo de 40 caracteres |
 
 ### Comandos
 
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-| 1 |  |  |  | 
-| 2 |  |  |  |  
-| ... |  |  |  | 
+| 1 | Aceitar | Aceita solicitação de reunião | Não se aplica | 
+| 2 | Recusar | Recusa solicitação de reunião | Não se aplica |  
+| 3 | Realizar Busca | Faz consulta a partir do nome informado pelo usuário | Não se aplica | 
