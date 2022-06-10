@@ -1,8 +1,8 @@
 ##  Interface de usuário [Página de Início]
 
+### Leiaute sugerido
 
-
-Esboço da interface [Página de Início]
+![pagina-inicio](https://user-images.githubusercontent.com/70493951/172970199-34797b6b-f678-42d8-b989-6d15732e8679.png)
 
 ### Campos
 
@@ -24,7 +24,9 @@ Esboço da interface [Página de Início]
 
 ### Leiaute sugerido
 
-Esboço da interface [Cadastro Startup]
+![cadastro-startup-1](https://user-images.githubusercontent.com/70493951/172965468-aba39a35-9a7a-43c9-9054-93d742fafbd7.png)
+![cadastro-2](https://user-images.githubusercontent.com/70493951/172966200-9d6d9d57-1345-4fe4-8830-38fd5f01f1fb.png)
+![cadastro-3](https://user-images.githubusercontent.com/70493951/172966229-8a8b8cf0-6d6e-4046-9059-afbab96f4253.png)
 
 ### Campos
 
@@ -51,7 +53,9 @@ Esboço da interface [Cadastro Startup]
 
 ### Leiaute sugerido
 
-Esboço da interface [Cadastro Corporate]
+![cadastro-corporate-1](https://user-images.githubusercontent.com/70493951/172967994-96d262b0-d2b7-4a06-b4c6-e6b5900f9c94.png)
+![cadastro-corporate-2](https://user-images.githubusercontent.com/70493951/172967996-49b47dd8-4088-447f-bcdf-44b87b5fd12d.png)
+![cadastro-corporate-3](https://user-images.githubusercontent.com/70493951/172969768-fc1427c2-0685-437b-ae6f-cee76a82fe48.png)
 
 ### Campos
 
@@ -78,7 +82,8 @@ Esboço da interface [Cadastro Corporate]
 
 ### Leiaute sugerido
 
-Esboço da interface [Busca]
+![busca](https://user-images.githubusercontent.com/70493951/172967992-6c4d7644-8123-4a84-944b-637279f8a471.png)
+![busca2](https://user-images.githubusercontent.com/70493951/172971138-3c34b09e-ce8b-4832-8444-b5f0b1ee0315.png)
 
 ### Campos
 
@@ -101,7 +106,9 @@ Esboço da interface [Busca]
 
 ### Leiaute sugerido
 
-Esboço da interface [Perfil da Startup]
+![perfil-startup-1](https://user-images.githubusercontent.com/70493951/172970580-86ecb376-ac84-4bd4-9187-c245f90e230d.png)
+![perfil-startup-2](https://user-images.githubusercontent.com/70493951/172970583-1c1bd00e-20c4-483f-8a5c-46ed82755813.png)
+![perfil-startup-3](https://user-images.githubusercontent.com/70493951/172970585-71b986dd-412b-44ac-979d-d11900ce75a8.png)
 
 ### Campos
 
@@ -125,7 +132,9 @@ Esboço da interface [Perfil da Startup]
 
 ### Leiaute sugerido
 
-Esboço da interface [Perfil da Corporate]
+![perfil-startup-1](https://user-images.githubusercontent.com/70493951/172970580-86ecb376-ac84-4bd4-9187-c245f90e230d.png)
+![perfil-startup-2](https://user-images.githubusercontent.com/70493951/172970583-1c1bd00e-20c4-483f-8a5c-46ed82755813.png)
+![perfil-startup-3](https://user-images.githubusercontent.com/70493951/172970585-71b986dd-412b-44ac-979d-d11900ce75a8.png)
 
 ### Campos
 
@@ -149,7 +158,7 @@ Esboço da interface [Perfil da Corporate]
 
 ### Leiaute sugerido
 
-Esboço da interface [Agenda da Startup]
+![agenda](https://user-images.githubusercontent.com/70493951/172970838-ddd3947e-f02f-483c-9840-7f6fdd803eb0.png)
 
 ### Campos
 
@@ -169,7 +178,7 @@ Esboço da interface [Agenda da Startup]
 
 ### Leiaute sugerido
 
-Esboço da interface [Agenda da Corporate]
+![agenda](https://user-images.githubusercontent.com/70493951/172970838-ddd3947e-f02f-483c-9840-7f6fdd803eb0.png)
 
 ### Campos
 
