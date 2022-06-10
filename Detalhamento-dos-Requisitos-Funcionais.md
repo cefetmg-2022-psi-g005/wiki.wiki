@@ -8,8 +8,8 @@
 
 |#| Código e Nome | Descrição | 
 |:-:|:-|:-|
-| 1 | CSU01 - Realizar Login | Enumera os passos que uma Start ou Corporate realiza no sistema para a realização do login. |
-| 2 | CSU02 - Cadastrar perfil | Enumera os passos que uma Start ou Corporate realiza no sistema para a realização do cadastro. |
+| 1 | CSU01 - Realizar Login | Enumera os passos que uma Startup ou Corporate realiza no sistema para a realização do login. |
+| 2 | CSU02 - Cadastrar perfil | Enumera os passos que uma Startup ou Corporate realiza no sistema para a realização do cadastro. |
 | 3 | CSU03 - Nome |  |
 | 4 | CSU04 - Nome |  |
 
