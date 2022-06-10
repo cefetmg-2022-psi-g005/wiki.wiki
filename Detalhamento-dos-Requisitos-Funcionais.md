@@ -57,15 +57,15 @@
 
 > 5 - Usuário digita sua descrição.
 
-> 7 Startup - Startup cria um novo serviço prestado.
+> 6 - Startup - Startup cria um novo serviço prestado.
 
-> 7 Corporate - Corporate cria um novo contato.
+> 6 - Corporate - Corporate cria um novo contato.
 
-> 8 Startup - Startup digita o resumo e a descrição do trabalho.
+> 7 - Startup - Startup digita o resumo e a descrição do trabalho.
 
-> 8 Corporate - Corporate digita seu nome, cargo, E-mail e telefone.
+> 7 - Corporate - Corporate digita seu nome, cargo, E-mail e telefone.
 
-> 9 - Sistema efetua o cadastro do perfil. 
+> 8 - Sistema efetua o cadastro do perfil. 
 
 > Extensões:
 
