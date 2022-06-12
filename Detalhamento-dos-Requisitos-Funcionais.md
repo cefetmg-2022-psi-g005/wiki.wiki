@@ -8,14 +8,12 @@
 
 |#| Código e Nome | Descrição | 
 |:-:|:-|:-|
-| 1 | CSU01 - Realizar Login | Enumera os passos que uma Startup ou Corporate realiza no sistema para a realização do login. |
+| 1 | CSU01 - Realizar login | Enumera os passos que uma Startup ou Corporate realiza no sistema para a efetuação do login. |
 | 2 | CSU02 - Cadastrar perfil | Enumera os passos que uma Startup ou Corporate realiza no sistema para a realização do cadastro. |
-| 3 | CSU03 - Nome |  |
-| 4 | CSU04 - Nome |  |
+| 3 | CSU03 - Aprovar acesso | Enumera os passos que o Administrador realiza no sistema para validar o cadastro e liberar o acesso. |
+| 4 | CSU04 - Aceitar/Rejeitar reunião | Enumera os passos que uma Startup ou Corporate realiza no sistema para aceitar uma solicitação de reunião. |
 
 ## Detalhamento Essencial do Caso de uso `Realizar Login`
-
-> Ator: Startup ou Corporate
 
 > Precondições: A Startup ou Corporate deve ter sido previamente cadastrada no sistema.
 
@@ -40,8 +38,6 @@
 > 3a - Se dados não forem encontrados, solicitar que a Startup/Corporate realize seu cadastro.
 
 ## Detalhamento Essencial do Caso de uso `Cadastrar perfil`
-
-> Ator: Startup ou Corporate
 
 > Precondições: Startup/Corporate não devem estar cadastrados no sistema.
 
@@ -72,3 +68,47 @@
 > 1a - Se algum campo não for preenchido, solicitar o preenchimento do(s) campo(s).
 
 > 2a - Dependendo do campo escolhido no fluxo 4, se abrem campos diferentes.
+
+## Detalhamento Essencial do Caso de uso `Aprovar acesso`
+
+> Precondições: Suas pré-condições é que o administrador informe os dados de login - usuário e senha - corretos, para que prossiga o processo. O principal acesso será do administrador.
+
+> Fluxo normal:
+
+> 1 - Autenticar Administrador.
+
+> 2 - Administrador informa usuário e senha.
+
+> 3 - Sistema autoriza a entrada ao sistema.
+
+> Extensões:
+
+> 2a - Se usuário e senha incorreto, solicitar novamente dados de login, ou recomendar a troca da senha.
+
+## Detalhamento Essencial do Caso de uso `Aceitar/Rejeitar reunião`
+
+> Precondições: A Startup ou Corporate deverá estar logada no sistema. Para isso, ele deve ser previamente cadastrado no sistema.
+
+> Fluxo normal:
+
+> 1 - O ator deve visitar o perfil da empresa, a qual pretende prestar/ solicitar serviço.
+
+> 2 - Caso tenha se interessado pelos dados fornecidos a ela, terá que solicitar um pedido de reunião, através de um botão no canto inferior direito da tela.
+
+> 3 - Informará data, hora e demais informações necessárias para a empresa pela qual se interessou.
+
+> 4 - O segundo ator, que anteriormente foi objeto de interesse do primeiro, avaliará o perfil da primeira empresa.
+
+> 5 - Se houver interesse de ambas as partes, a reunião será confirmada.
+
+> Extensões:
+
+> 1a - Pesquisa empresa por nome ou interesse de serviço.
+
+> 3a - O segundo ator receberá o pedido de reunião, com devidas informações e link para o perfil da primeira empresa.
+
+> 5a - Caso data e hora for um empecilho, tais informações poderão ser alteradas.
+
+> 5b - Com a reunião confirmada, os dois atores receberam pelo e-mail o link para o encontro, gerado automaticamente; além de terem sua reunião marcada na agenda.
+
+> 5c - Se não houver interesse, o pedido de reunião será cancelado.
