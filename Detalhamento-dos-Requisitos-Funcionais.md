@@ -2,7 +2,7 @@
 
 ## Diagrama de Casos de Uso (Diagrama de Contexto)
 
-> Adicionar imagens dos diagramas neste espaço.
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/70493951/173345543-626b1e45-923a-4769-839d-374ec8d95a61.png)
 
 ## Descrição em Alto Nível dos Casos de Uso
 
