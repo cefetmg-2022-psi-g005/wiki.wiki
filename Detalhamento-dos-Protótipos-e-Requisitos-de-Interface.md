@@ -35,7 +35,7 @@
 | 1 | Login | Login do usuário | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 20 caracteres |
 | 2 | Senha | Senha do usuário | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, mínimo 8 caracteres |
 | 3 | Nome | Nome da Startup | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 40 caracteres |
-| 4 | Seleção de Startup ou Corporate | Seleção do tipo de cadastro | Startup ou Corporate | Radio Button | Não se aplica |
+| 4 | Seleção de Startup ou Corporate | Seleção do tipo de cadastro | Startup ou Corporate | Caixa de Seleção | Não se aplica |
 | 5 | Descrição | Descrição da Startup | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 1500 caracteres |
 | 6 | Resumo | Resumo do Serviço Prestado pela Startup | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 500 caracteres |
 | 7 | Descrição | Descrição do Serviço Prestado pela Startup | Caracteres alfanuméricos | Texto | Campo de preenchimento obrigatório, máximo 1000 caracteres |
