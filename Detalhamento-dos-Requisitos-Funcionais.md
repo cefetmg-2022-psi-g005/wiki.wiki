@@ -2,7 +2,14 @@
 
 ## Diagrama de Casos de Uso (Diagrama de Contexto)
 
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/70493951/173345543-626b1e45-923a-4769-839d-374ec8d95a61.png)
+![diagrama-casos-de-uso drawio](https://user-images.githubusercontent.com/70493951/184724797-5d0fee60-73f3-4d36-a614-35d4073bc716.png)
+
+Fonte: draw.io
+
+
+![diagrama-casos-de-uso-edson](https://user-images.githubusercontent.com/70493951/184725204-3aef1909-7e3f-419d-9a3f-c38a15f3fee4.png)
+
+Fonte: Documentação Plataforma Matchmaking - Edson Marchetti
 
 ## Descrição em Alto Nível dos Casos de Uso
 
