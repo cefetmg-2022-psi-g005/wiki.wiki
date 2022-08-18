@@ -1,6 +1,6 @@
 ## Classes de Projeto do Sistema
 
-![diagrama-classes-atualizado drawio](https://user-images.githubusercontent.com/70493951/184725494-50efd27b-baa4-4825-8850-ca9a5dd48eac.png)
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/70493951/185269934-13a7db10-f448-485c-ab2f-dea2749f89c1.png)
 
 Fonte: draw.io
 
